@@ -12,7 +12,8 @@ La idea es crear una aplicación de juego de mesas, que pueda ser capaz de sopor
 * El estado del juego debe sincronizarse entre todos los jugadores conectados y los observadores, de forma que todos vean el mismo juego sin importar problemas como perdida de paquetes o request de datos. (Se recomienda usar un histórico de movidas compartido por todos)
 * La UI debe brindar una vista de la mesa con las siguientes caracteristicas:
   * La mesa debe contar con un espacio para las cartas de acciones boca abajo.
-  * Debe tener un espacio para las cartas ya jugadas boca arriba
+  * Debe tener un espacio para las cartas ya jugadas boca arriba.
+  * La mesa debe mostrar los espacios de los jugadores en sentido horario (configurable)
 * La UI debe brindar las siguientes características al jugador:
   * Una mano que solo él y los observadores puedan ver
   * Un espacio en mesa para su personaje
